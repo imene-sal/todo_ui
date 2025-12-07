@@ -18,10 +18,10 @@ A beautiful and functional Todo application built with Flutter, featuring modern
 ## Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![home Page](screenshots/details.png)
 
 ### Task Details Page
-![Details Page](screenshots/details.png)
+![home2 Page](screenshots/details.png)
 
 ## Getting Started
 
